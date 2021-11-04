@@ -3,7 +3,7 @@
 Relacy Race Detector is a tool for the efficient execution of unit-tests for synchronization algorithms written in C++0x.
 Every user thread is represented as a fiber (ucontext). Only one fiber is running at any time, and a special scheduler controls interleaving between the fibers. 
 
-With tje random scheduler it just executes a large number of the possible interleavings between threads. With the full search scheduler or context-bound scheduler it systematically executes all possible interleavings between threads. While executing a particular interleaving it performs an exhaustive verification of various aspects of execution (races, accesses to freed memory etc).
+With the random scheduler it just executes a large number of the possible interleavings between threads. With the full search scheduler or context-bound scheduler it systematically executes all possible interleavings between threads. While executing a particular interleaving it performs an exhaustive verification of various aspects of execution (races, accesses to freed memory etc).
 
 If no errors are found then verification terminates when a particular number of interleavings are verified (for the random scheduler), or when all possible interleavings are verified (for the full search scheduler). If an error is found, then the tool outputs the execution history which led to the error and then terminates.
 
