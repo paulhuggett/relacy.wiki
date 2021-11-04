@@ -1,13 +1,13 @@
 # Relacy Race Detector
 
-Relacy Race Detector is a tool for efficient execution of unit-tests for synchronization algorithms written in C++0x.
-Every user thread is represented as a fiber (ucontext). Every time only one fiber is running, and special scheduler controls interleaving between fibers. 
+Relacy Race Detector is a tool for the efficient execution of unit-tests for synchronization algorithms written in C++0x.
+Every user thread is represented as a fiber (ucontext). Only one fiber is running at any time, and a special scheduler controls interleaving between the fibers. 
 
-With random scheduler it just executes numerous amount of various interleavings between threads. With full search scheduler or context-bound scheduler it systematically executes all possible interleavings between threads. While executing particular interleaving it makes exhaustive verification of various aspects of execution (races, accesses to freed memory etc).
+With tje random scheduler it just executes a large number of the possible interleavings between threads. With the full search scheduler or context-bound scheduler it systematically executes all possible interleavings between threads. While executing a particular interleaving it performs an exhaustive verification of various aspects of execution (races, accesses to freed memory etc).
 
-If no errors found then verification terminates when particular number of interleavings are verified (for random scheduler), or when all possible interleavings are verified (for full search scheduler). If error is found then tool outputs execution history which leads to error and terminates.
+If no errors are found then verification terminates when a particular number of interleavings are verified (for the random scheduler), or when all possible interleavings are verified (for the full search scheduler). If an error is found, then the tool outputs the execution history which led to the error and then terminates.
 
-Physically Relacy Race Detector is a header-only library for C++98.
+Physically, Relacy Race Detector is a header-only library for C++98.
 
 ## Features 
 
@@ -23,7 +23,7 @@ Physically Relacy Race Detector is a header-only library for C++98.
 ## Detectable Errors
 
 - Race condition (type 1 and type 2, according to ISO C++0x)
-- Access to uninitialized variable
+- Access to uninitialized variables
 - Access to freed memory
 - Double free
 - Memory leak
